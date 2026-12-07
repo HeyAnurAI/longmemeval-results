@@ -1,0 +1,70 @@
+{
+  "provenance": {
+    "benchmark": "LongMemEval_S (cleaned), https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned",
+    "commit": "78dfb1480365cca374a809b9b621e2f591b7001d",
+    "dirty": true,
+    "claudeCode": "2.1.337 (Claude Code)",
+    "model": "Haiku 5.5 · Fastest for quick answers",
+    "judge": "Sonnet 5.5 · Efficient for routine tasks",
+    "judgePrompts": "src/evaluation/evaluate_qa.py, word for word; the paper's judge is GPT-4o",
+    "judgeGrades": "3 an answer, the majority counts",
+    "answerPrompt": "full-context: src/generation full-history, json, direct reading",
+    "ids": [
+      "06f04340",
+      "0ea62687",
+      "4388e9dd",
+      "488d3006",
+      "a96c20ee_abs",
+      "af8d2e46",
+      "ce6d2d27",
+      "d6233ab6",
+      "e48988bc",
+      "f523d9fe"
+    ],
+    "perType": null,
+    "host": "darwin 27.2.0"
+  },
+  "summary": [
+    {
+      "way": "mem0",
+      "answered": 10,
+      "accuracy": 0.8,
+      "byKind": {
+        "abstention": {
+          "n": 1,
+          "right": 1
+        },
+        "knowledge-update": {
+          "n": 1,
+          "right": 1
+        },
+        "multi-session": {
+          "n": 1,
+          "right": 1
+        },
+        "single-session-assistant": {
+          "n": 4,
+          "right": 3
+        },
+        "single-session-preference": {
+          "n": 2,
+          "right": 2
+        },
+        "single-session-user": {
+          "n": 1,
+          "right": 0
+        }
+      },
+      "tokensMedian": 40742,
+      "tokensAll": {
+        "input": 20,
+        "cachedRead": 65258,
+        "cachedWrite": 336953,
+        "output": 5683
+      },
+      "secondsMedian": 4.9845,
+      "toolCallsMedian": 0
+    }
+  ],
+  "failed": []
+}

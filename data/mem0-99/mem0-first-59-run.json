@@ -1,0 +1,288 @@
+{
+  "provenance": {
+    "benchmark": "LongMemEval_S (cleaned), https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned",
+    "commit": "a4706176d87bd3328acd7a6af3e4d73a0fe8a9da",
+    "dirty": false,
+    "claudeCode": "2.1.337 (Claude Code)",
+    "model": "Haiku 5.5 · Fastest for quick answers",
+    "judge": "Sonnet 5.5 · Efficient for routine tasks",
+    "judgePrompts": "src/evaluation/evaluate_qa.py, word for word; the paper's judge is GPT-4o",
+    "answerPrompt": "full-context: src/generation full-history, json, direct reading",
+    "ids": [
+      "982b5123_abs",
+      "gpt4_70e84552_abs",
+      "a96c20ee_abs",
+      "eeda8a6d_abs",
+      "6aeb4375_abs",
+      "ba358f49_abs",
+      "0ddfec37_abs",
+      "f4f1d8a4_abs",
+      "gpt4_93159ced_abs",
+      "gpt4_fe651585_abs",
+      "9bbe84a2",
+      "6aeb4375",
+      "618f13b2",
+      "5c40ec5b",
+      "50635ada",
+      "e493bb7c",
+      "69fee5aa",
+      "06db6396",
+      "affe2881",
+      "ce6d2d27",
+      "d905b33f",
+      "d6062bb9",
+      "81507db6",
+      "ef9cf60a",
+      "60472f9c",
+      "aae3761f",
+      "21d02d0d",
+      "0ea62687",
+      "e831120c",
+      "6c49646a",
+      "65240037",
+      "ceb54acb",
+      "e9327a54",
+      "51b23612",
+      "a40e080f",
+      "e48988bc",
+      "f523d9fe",
+      "89527b6b",
+      "488d3006",
+      "4388e9dd",
+      "07b6f563",
+      "d24813b1",
+      "195a1a1b",
+      "caf03d32",
+      "06f04340",
+      "d6233ab6",
+      "8a2466db",
+      "fca70973",
+      "a89d7624",
+      "75832dbd",
+      "4fd1909e",
+      "5d3d2817",
+      "86b68151",
+      "311778f1",
+      "6ade9755",
+      "75499fd8",
+      "3d86fd0a",
+      "3b6f954b",
+      "6f9b354f",
+      "af8d2e46",
+      "gpt4_f420262c",
+      "gpt4_6dc9b45b",
+      "71017277",
+      "gpt4_68e94287",
+      "4dfccbf7",
+      "b29f3365",
+      "gpt4_b5700ca9",
+      "gpt4_74aed68e",
+      "gpt4_2c50253f",
+      "gpt4_4929293b"
+    ],
+    "perType": 10,
+    "host": "darwin 27.2.0"
+  },
+  "summary": [
+    {
+      "way": "mem0",
+      "answered": 59,
+      "accuracy": 0.8135593220338984,
+      "byKind": {
+        "abstention": {
+          "n": 8,
+          "right": 7
+        },
+        "knowledge-update": {
+          "n": 9,
+          "right": 9
+        },
+        "multi-session": {
+          "n": 9,
+          "right": 8
+        },
+        "single-session-assistant": {
+          "n": 6,
+          "right": 4
+        },
+        "single-session-preference": {
+          "n": 8,
+          "right": 4
+        },
+        "single-session-user": {
+          "n": 9,
+          "right": 9
+        },
+        "temporal-reasoning": {
+          "n": 10,
+          "right": 7
+        }
+      },
+      "tokensMedian": 40151,
+      "tokensAll": {
+        "input": 118,
+        "cachedRead": 621451,
+        "cachedWrite": 1762050,
+        "output": 36560
+      },
+      "secondsMedian": 4.721,
+      "toolCallsMedian": 0
+    },
+    {
+      "way": "mem0-published",
+      "answered": 59,
+      "accuracy": 0,
+      "byKind": {
+        "abstention": {
+          "n": 8,
+          "right": 0
+        },
+        "knowledge-update": {
+          "n": 9,
+          "right": 0
+        },
+        "multi-session": {
+          "n": 9,
+          "right": 0
+        },
+        "single-session-assistant": {
+          "n": 6,
+          "right": 0
+        },
+        "single-session-preference": {
+          "n": 8,
+          "right": 0
+        },
+        "single-session-user": {
+          "n": 9,
+          "right": 0
+        },
+        "temporal-reasoning": {
+          "n": 10,
+          "right": 0
+        }
+      },
+      "tokensMedian": 87932,
+      "tokensAll": {
+        "input": 236,
+        "cachedRead": 3240681,
+        "cachedWrite": 1975443,
+        "output": 0
+      },
+      "secondsMedian": 3.569,
+      "toolCallsMedian": 0
+    }
+  ],
+  "failed": [
+    {
+      "id": "a96c20ee_abs",
+      "way": "mem0",
+      "error": "Error: a96c20ee_abs: 1 pairs weren't stored in Mem0."
+    },
+    {
+      "id": "a96c20ee_abs",
+      "way": "mem0-published",
+      "error": "Error: a96c20ee_abs: 1 pairs weren't stored in Mem0."
+    },
+    {
+      "id": "f4f1d8a4_abs",
+      "way": "mem0",
+      "error": "Error: f4f1d8a4_abs: 1 pairs weren't stored in Mem0."
+    },
+    {
+      "id": "f4f1d8a4_abs",
+      "way": "mem0-published",
+      "error": "Error: f4f1d8a4_abs: 1 pairs weren't stored in Mem0."
+    },
+    {
+      "id": "ce6d2d27",
+      "way": "mem0",
+      "error": "Error: ce6d2d27: 1 pairs weren't stored in Mem0."
+    },
+    {
+      "id": "ce6d2d27",
+      "way": "mem0-published",
+      "error": "Error: ce6d2d27: 1 pairs weren't stored in Mem0."
+    },
+    {
+      "id": "0ea62687",
+      "way": "mem0",
+      "error": "Error: 0ea62687: 1 pairs weren't stored in Mem0."
+    },
+    {
+      "id": "0ea62687",
+      "way": "mem0-published",
+      "error": "Error: 0ea62687: 1 pairs weren't stored in Mem0."
+    },
+    {
+      "id": "e48988bc",
+      "way": "mem0",
+      "error": "Error: e48988bc: 1 pairs weren't stored in Mem0."
+    },
+    {
+      "id": "e48988bc",
+      "way": "mem0-published",
+      "error": "Error: e48988bc: 1 pairs weren't stored in Mem0."
+    },
+    {
+      "id": "f523d9fe",
+      "way": "mem0",
+      "error": "Error: f523d9fe: 1 pairs weren't stored in Mem0."
+    },
+    {
+      "id": "f523d9fe",
+      "way": "mem0-published",
+      "error": "Error: f523d9fe: 1 pairs weren't stored in Mem0."
+    },
+    {
+      "id": "488d3006",
+      "way": "mem0",
+      "error": "Error: 488d3006: 1 pairs weren't stored in Mem0."
+    },
+    {
+      "id": "488d3006",
+      "way": "mem0-published",
+      "error": "Error: 488d3006: 1 pairs weren't stored in Mem0."
+    },
+    {
+      "id": "4388e9dd",
+      "way": "mem0",
+      "error": "Error: 4388e9dd: 1 pairs weren't stored in Mem0."
+    },
+    {
+      "id": "4388e9dd",
+      "way": "mem0-published",
+      "error": "Error: 4388e9dd: 1 pairs weren't stored in Mem0."
+    },
+    {
+      "id": "06f04340",
+      "way": "mem0",
+      "error": "Error: 06f04340: 1 pairs weren't stored in Mem0."
+    },
+    {
+      "id": "06f04340",
+      "way": "mem0-published",
+      "error": "Error: 06f04340: 1 pairs weren't stored in Mem0."
+    },
+    {
+      "id": "d6233ab6",
+      "way": "mem0",
+      "error": "Error: d6233ab6: 1 pairs weren't stored in Mem0."
+    },
+    {
+      "id": "d6233ab6",
+      "way": "mem0-published",
+      "error": "Error: d6233ab6: 1 pairs weren't stored in Mem0."
+    },
+    {
+      "id": "af8d2e46",
+      "way": "mem0",
+      "error": "Error: af8d2e46: 2 pairs weren't stored in Mem0."
+    },
+    {
+      "id": "af8d2e46",
+      "way": "mem0-published",
+      "error": "Error: af8d2e46: 2 pairs weren't stored in Mem0."
+    }
+  ]
+}

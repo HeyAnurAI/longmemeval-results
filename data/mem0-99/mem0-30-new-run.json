@@ -1,0 +1,74 @@
+{
+  "provenance": {
+    "benchmark": "LongMemEval_S (cleaned), https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned",
+    "commit": "78dfb1480365cca374a809b9b621e2f591b7001d",
+    "dirty": true,
+    "claudeCode": "2.1.337 (Claude Code)",
+    "model": "Haiku 5.5 · Fastest for quick answers",
+    "judge": "Sonnet 5.5 · Efficient for routine tasks",
+    "judgePrompts": "src/evaluation/evaluate_qa.py, word for word; the paper's judge is GPT-4o",
+    "judgeGrades": "3 an answer, the majority counts",
+    "answerPrompt": "full-context: src/generation full-history, json, direct reading",
+    "ids": [
+      "031748ae_abs",
+      "0862e8bf_abs",
+      "0977f2af",
+      "09ba9854_abs",
+      "0f05491a",
+      "15745da0_abs",
+      "19b5f2b3_abs",
+      "2133c1b5_abs",
+      "22d2cb42",
+      "2311e44b_abs",
+      "2698e78f",
+      "2698e78f_abs",
+      "29f2956b_abs",
+      "59524333",
+      "60bf93ed_abs",
+      "6456829e_abs",
+      "80ec1f4f_abs",
+      "88432d0a_abs",
+      "8fb83627",
+      "945e3d21",
+      "b01defab",
+      "bc8a6e93_abs",
+      "c8090214_abs",
+      "dad224aa",
+      "e5ba910e_abs",
+      "e61a7584",
+      "edced276_abs",
+      "f4f1d8a4_abs",
+      "f685340e_abs",
+      "gpt4_c27434e8_abs"
+    ],
+    "perType": null,
+    "host": "darwin 27.2.0"
+  },
+  "summary": [
+    {
+      "way": "mem0",
+      "answered": 30,
+      "accuracy": 0.8666666666666667,
+      "byKind": {
+        "abstention": {
+          "n": 20,
+          "right": 16
+        },
+        "knowledge-update": {
+          "n": 10,
+          "right": 10
+        }
+      },
+      "tokensMedian": 40290,
+      "tokensAll": {
+        "input": 60,
+        "cachedRead": 312940,
+        "cachedWrite": 890026,
+        "output": 12468
+      },
+      "secondsMedian": 4.939,
+      "toolCallsMedian": 0
+    }
+  ],
+  "failed": []
+}
