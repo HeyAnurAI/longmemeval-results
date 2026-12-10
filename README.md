@@ -1,4 +1,4 @@
-# LongMemEval: Anur against the whole history and Mem0
+# LongMemEval: an agent that searches vs. one given the whole history
 
 Every answer, grade, tool call and token count behind our December 2026 LongMemEval post. `python3 scripts/score.py` recomputes every number below from the files in `data/`, using only Python's standard library.
 
