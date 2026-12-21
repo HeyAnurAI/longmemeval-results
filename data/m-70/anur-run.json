@@ -1,0 +1,133 @@
+{
+  "provenance": {
+    "benchmark": "LongMemEval_M (cleaned), https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned",
+    "commit": "fc3d07f285816e060b62d1f49570070b500270c2",
+    "dirty": false,
+    "claudeCode": "2.1.337 (Claude Code)",
+    "model": "Haiku 5.5 · Fastest for quick answers",
+    "judge": "Sonnet 5.5 · Efficient for routine tasks",
+    "judgePrompts": "src/evaluation/evaluate_qa.py, word for word; the paper's judge is GPT-4o",
+    "answerPrompt": "full-context: src/generation full-history, json, direct reading",
+    "ids": [
+      "982b5123_abs",
+      "gpt4_70e84552_abs",
+      "a96c20ee_abs",
+      "eeda8a6d_abs",
+      "6aeb4375_abs",
+      "ba358f49_abs",
+      "0ddfec37_abs",
+      "f4f1d8a4_abs",
+      "gpt4_93159ced_abs",
+      "gpt4_fe651585_abs",
+      "9bbe84a2",
+      "6aeb4375",
+      "618f13b2",
+      "5c40ec5b",
+      "50635ada",
+      "e493bb7c",
+      "69fee5aa",
+      "06db6396",
+      "affe2881",
+      "ce6d2d27",
+      "d905b33f",
+      "d6062bb9",
+      "81507db6",
+      "ef9cf60a",
+      "60472f9c",
+      "aae3761f",
+      "21d02d0d",
+      "0ea62687",
+      "e831120c",
+      "6c49646a",
+      "65240037",
+      "ceb54acb",
+      "e9327a54",
+      "51b23612",
+      "a40e080f",
+      "e48988bc",
+      "f523d9fe",
+      "89527b6b",
+      "488d3006",
+      "4388e9dd",
+      "07b6f563",
+      "d24813b1",
+      "195a1a1b",
+      "caf03d32",
+      "06f04340",
+      "d6233ab6",
+      "8a2466db",
+      "fca70973",
+      "a89d7624",
+      "75832dbd",
+      "4fd1909e",
+      "5d3d2817",
+      "86b68151",
+      "311778f1",
+      "6ade9755",
+      "75499fd8",
+      "3d86fd0a",
+      "3b6f954b",
+      "6f9b354f",
+      "af8d2e46",
+      "gpt4_f420262c",
+      "gpt4_6dc9b45b",
+      "71017277",
+      "gpt4_68e94287",
+      "4dfccbf7",
+      "b29f3365",
+      "gpt4_b5700ca9",
+      "gpt4_74aed68e",
+      "gpt4_2c50253f",
+      "gpt4_4929293b"
+    ],
+    "perType": 10,
+    "host": "darwin 27.2.0"
+  },
+  "summary": [
+    {
+      "way": "anur-meaning",
+      "answered": 70,
+      "accuracy": 0.7,
+      "byKind": {
+        "abstention": {
+          "n": 10,
+          "right": 7
+        },
+        "knowledge-update": {
+          "n": 10,
+          "right": 8
+        },
+        "multi-session": {
+          "n": 10,
+          "right": 4
+        },
+        "single-session-assistant": {
+          "n": 10,
+          "right": 10
+        },
+        "single-session-preference": {
+          "n": 10,
+          "right": 4
+        },
+        "single-session-user": {
+          "n": 10,
+          "right": 9
+        },
+        "temporal-reasoning": {
+          "n": 10,
+          "right": 7
+        }
+      },
+      "tokensMedian": 256467,
+      "tokensAll": {
+        "input": 446,
+        "cachedRead": 13681029,
+        "cachedWrite": 5490927,
+        "output": 89259
+      },
+      "secondsMedian": 29.070999999999998,
+      "toolCallsMedian": 3
+    }
+  ],
+  "failed": []
+}

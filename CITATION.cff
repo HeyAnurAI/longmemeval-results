@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use these results, please cite them as below."
+title: "LongMemEval results: an agent that searches an Anur doc against one given the whole history"
+type: dataset
+authors:
+  - family-names: Khandelwal
+    given-names: Harshit
+date-released: 2026-12-07
+url: "https://heyanur.ai/blog/longmemeval"
+repository-code: "https://github.com/HeyAnurAI/longmemeval-results"
+abstract: >-
+  All 500 questions of LongMemEval_S (cleaned), answered by Claude Haiku 5.5 two ways and graded
+  three times by Claude Sonnet 5.5 with the paper's grading prompt: whole history 85.2%, an agent
+  searching an Anur doc 82.6% at about 26% of the token cost. Mem0 on 99 questions, and Anur on 70
+  questions of LongMemEval_M. Every answer, grade, tool call and token count.
+keywords:
+  - LongMemEval
+  - long-term memory
+  - LLM agents
+  - benchmark
+  - Anur
+references:
+  - type: article
+    title: "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory"
+    authors:
+      - family-names: Wu
+        given-names: Di
+      - family-names: Wang
+        given-names: Hongwei
+      - family-names: Yu
+        given-names: Wenhao
+      - family-names: Zhang
+        given-names: Yuwei
+      - family-names: Chang
+        given-names: Kai-Wei
+      - family-names: Yu
+        given-names: Dong
+    year: 2025
+    url: "https://arxiv.org/abs/2410.10813"
