@@ -84,3 +84,14 @@ for name, ok in [("Whole history", full_ok), ("Anur", anur_ok), ("Mem0", mem0_ok
 oa = sum(anur_ok[i] and not mem0_ok[i] for i in ids99)
 om = sum(mem0_ok[i] and not anur_ok[i] for i in ids99)
 print(f"Only Anur right: {oa}, only Mem0 right: {om}, McNemar p = {mcnemar(oa, om):.2f}")
+
+print("\nLongMemEval_M (about 474 chats a question), a sample of 70: ten of each kind")
+m70 = answers([D / "m-70/anur-answers.jsonl"], "anur-meaning")
+assert len(m70) == 70
+print(f"Anur on M, graded once: {sum(r['label'] for r in m70.values())} of 70")
+# Two later passes, each three grades an answer with the majority counting, on M and on S. The S answers
+# are the earlier Anur run in full-context-answers.jsonl (way "anur-meaning"), from the same days' code.
+for name in ("m", "s"):
+    passes = [json.load(open(D / f"m-70/{name}-labels-3-grades-pass-{n}.json")) for n in (1, 2)]
+    assert all(set(p) == set(m70) for p in passes)
+    print(f"Anur on {name.upper()}, the same 70, three grades: " + " and ".join(f"{sum(p.values())}" for p in passes) + " of 70")
